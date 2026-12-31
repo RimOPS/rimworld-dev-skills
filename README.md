@@ -50,8 +50,8 @@ if the anonymous GitHub API rate limit is hit, and `RW_WORKSHOP_DIR` when the
 game is not inside a Steam library.
 
 RIMAPI 2.0.0 lists and runs debug actions and saves games without a companion
-mod. RimWorld 1.6 needs RIMAPI 1.12 plus the RIMAPI Debug
-Actions companion, from the skills at commit 92a7680.
+mod. RimWorld 1.6 needs RIMAPI 1.12 plus the RIMAPI Debug Actions companion,
+from the skills at commit 92a7680.
 
 ## Multica workspace
 
