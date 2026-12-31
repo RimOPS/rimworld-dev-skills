@@ -41,15 +41,17 @@ A consumer names where each non-official baseline mod comes from:
 }
 ```
 
-`github_release` takes an optional `"tag"`; without it the latest non-prerelease
-is used, and the release must have exactly one `.zip` asset. Set `GITHUB_TOKEN`
+We recommend keeping `"tag": "v2.0.0"` as shown because the shared skills
+target RIMAPI 2.0.0 on RimWorld 1.7. If you prefer to fetch the latest stable
+release automatically, you can omit `tag`.
+
+The GitHub release must have exactly one `.zip` asset. Set `GITHUB_TOKEN`
 if the anonymous GitHub API rate limit is hit, and `RW_WORKSHOP_DIR` when the
 game is not inside a Steam library.
 
-The skills target RimWorld 1.7 with RIMAPI 2.0.0 alone, which lists, runs and
-saves through its own routes. Leave `tag` unset to select the latest stable
-release automatically. RimWorld 1.6 needs RIMAPI 1.12 plus the RIMAPI Debug
-Actions companion, from the skills at commit 92a7680.
+RIMAPI 2.0.0 lists and runs debug actions and saves games without a companion
+mod. RimWorld 1.6 needs RIMAPI 1.12 plus the RIMAPI Debug Actions companion,
+from the skills at commit 92a7680.
 
 ## Multica workspace
 
